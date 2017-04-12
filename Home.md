@@ -3,4 +3,4 @@ Welcome to the DosBot wiki!
 Cathegories
 -----
 **Setting up dependencies**
-* [SongRequest - Update VLC](subwiki)
+* [SongRequest - Update VLC](SongRequest---Updating-VLC)
