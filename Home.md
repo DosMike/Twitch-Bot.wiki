@@ -5,4 +5,4 @@ Welcome to the DosBot wiki!
 
 These should be optional, but you may want to take a look at them anyways
 * [Fix Console Output](Console-Output-looks-strange)
-* [SongRequest - Update VLC](SongRequest---Updating-VLC)
+* [SongRequest - Update VLC](SongRequest-−-Updating-VLC)
