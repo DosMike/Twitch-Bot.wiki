@@ -1,4 +1,4 @@
-Chat triggers are used to limit built in commands and create simple custom commands.
+Chat triggers are used to limit built in commands and create simple custom commands. The Chat triggers for this bot are saved in `chat_trigger.txt` for you to edit.
 
 Lines starting with a semicolon are ignored as comment line to help you document the file.
 
