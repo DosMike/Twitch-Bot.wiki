@@ -11,3 +11,4 @@ These should be optional, but you may want to take a look at them anyways
 
 **READ ALL OF THESE** - if you didn't I won't help you!
 * [Basic setup - how to get it to work](Basic-setup)
+* [Configure and create commands - Chat-Triggers](Chat-Trigger)
